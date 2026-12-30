@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local security configuration and generated reports
+config/trusted_ips.txt
+security_report.*
+reports/
+
+# Vim temporary files
+*.swp
+*.swo
+.*.sw?
+
+# Allow sanitized sample authentication log
+!sample_logs/auth_sample.log
