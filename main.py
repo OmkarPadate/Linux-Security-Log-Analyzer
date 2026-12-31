@@ -51,7 +51,7 @@ def main():
         parser.error("Threshold and window must be positive.")
 
     try:
-        from log_parser import parse_log
+        from src.log_parser import parse_log
 
         events = parse_log(args.log_file)
 
